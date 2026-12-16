@@ -1,0 +1,30 @@
+{
+  "name": "employee_management_system",
+  "version": "1.0.0",
+  "description": "ems",
+  "homepage": "https://github.com/shivv2430/FSD_3rdSem#readme",
+  "bugs": {
+    "url": "https://github.com/shivv2430/FSD_3rdSem/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shivv2430/FSD_3rdSem.git"
+  },
+  "license": "ISC",
+  "author": "shivani",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
